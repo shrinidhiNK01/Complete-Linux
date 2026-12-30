@@ -1,10 +1,16 @@
 Linux is Open source OS like windows and macos
 free to use, customize, share
+Linux is biult using Unix , but Unix is licensed and Linux is open source
 known for speed, security, stability 
 free and no license cost
 secure and less affected by virus 
 fast performance, 
+Linux is a kernal , that manage system resources , Communication between software and hardware
 Popular for programming ,servers,ethical hacking 
+Linux kernal is like a engine , through which all other companies build there own car by this engine(ubuntu, centos,redhat, kali etc Linux disributions)
+Multiuser, Multitasking
+We run linux on windows using Virtualisation by Hypervisor software(That run virtual Machines)
+eg:-Virtualbox, VMWare
 WSL:= windows subsystem for linux 
    := lets u run linux inside windows without installing it separately 
    :=usefull for coding and using linux tools on windows 
@@ -61,6 +67,25 @@ Commonds:-
 37)relative path = the link that starts from current directory to the destination eg:- cd newfolder/newfolder
 38)cp <file> /dest/path :- copy and paste a file from one folder to another in linux eg:- cp hello.txt newfolder/
 39)cp fileA fileB :- copy content of a file to another file in linux 
+40)ls -l = show detailed file info 
+41)cd ~ = home directory 
+42)head -5 test.csv
+43)tail -5 test.csv
+44)sort file
+45)sort -r file  = reverse reversing
+46)sort file | uniq = Find uniq(operation)
+47)split -l 3 file = splite a file of 3 lines each 
+48)grep "word" file = search a word and display matching content from a file in linux 
+49)egrep "word1|word2" file = search multiple word and display matching content from a file in linux 
+49)ls x*  = give me the files that name starts with x
+50)ls *.csv = file name starting it can be anything , but it has to end with .csv
+51)touch file{1..10} = make files from file 1 to file 10, it is a range 
+52)shuf file = shuffle content of a file 
+53)wc -l file = count no of lines in a file in linux
+54)cmp fileA fileB = check if two files are identical or not in linux 
+55)diff -u fileA fileB = compare and display difference between 2 files 
+
+
 
 File permissions and ownerships:-
 ====================================
@@ -117,17 +142,57 @@ file2
 unzip archive.zip
 
 
+Linux organises files a tree structure
+Putty Terminal = widely used for remote access to servers via ssh, it is a free and open source terminal
+sudo apt update
+ip addr
 
+WinScp
+=========
+A free SFTP, SCP, and FTP client for Windows that
+allows secure file transfer between your local
+machine and a remote server.
 
+SCP (Secure Copy Protocol)
+=================================
+is a command-line tool used for securely
+transferring files between a local and a remote
+host, or between two remote hosts, using SSH for
+encryption and authentication.
+commond:- 
+========
+scp /local/file
+username@remote_host:/path/ 
 
+Kali Linux
+=========================
+Kali Linux is an exciting and powerful Linux distribution
+designed specifically for cybersecurity enthusiasts.
+It is developed, maintained, and funded by Offensive
+Security.
 
+      Uses of Kali Linux
+      ====================
+1)Ethical Hacking and Penetration Testing:
+==================================================
+With tools like Metasploit and Nmap pre-installed, you can simulate
+cyber-attacks to find vulnerabilities in networks and systems. This
+helps in understanding how hackers operate and learning how to
+defend against them.
 
+2)Wireless Network Auditing:
+================================
+Kali Linux includes tools like Aircrack-ng that allow
+you to test the security of Wi-Fi networks. You can
+see how secure your network is and learn about
+wireless security practices.
 
-
-
-
-
-
+3)Digital Forensics:
+=======================
+Tools like Autopsy and Foremost help you recover
+and analyze data from digital devices.
+This can be crucial for understanding data breaches
+and investigating cybercrimes.
 
 
 
