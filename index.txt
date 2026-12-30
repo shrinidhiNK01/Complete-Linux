@@ -84,7 +84,10 @@ Commonds:-
 53)wc -l file = count no of lines in a file in linux
 54)cmp fileA fileB = check if two files are identical or not in linux 
 55)diff -u fileA fileB = compare and display difference between 2 files 
-
+56)find /path/ -name <file>  = find a file in linux 
+eg:- /path/ = ./
+57)sudo updatedb
+   locate  <file> = find a file in linux  
 
 
 File permissions and ownerships:-
@@ -130,11 +133,42 @@ Archiving & Compressing:-
 2)zip -------Create zip archives----------- None
 3)unzip------Extract zip archives---------- None
 
+Utilities:-
+============
+1)history = track old commonds 
+2)help 
+eg:- ls --help = it will give me the correct syntax 
+3)man = read or get more info about a commond 
+eg:- man ls 
+4)which = check whic executable is using for a commond 
+eg:- which ls 
+5)Calculator
+============
+bc 
+4*5
+3+6
+6-7
+etc 
 
+6)Calender
+=============
+cal 
+cal 2020
+cal JAN 2020
 
-
-
+7)uptime = how long server has been running in linux 
+8)script = record ur actiity on terminal 
+9)alias l="ls -ltr" = create a short cut of a long commond
+alias -p 
+this is temp 
+10)gzip -k file = compress a file in linux 
+11)gzip -d file 
+   gunzip file = decompress a file in linux
+12)tar -csf myfiles.tar.gz  myfiles/ = compress a folder in linux
+13)tar -xzf myfiles. tar.gz = decompress a folder in linux 
 archive.tar.gz dir/
+14)zip  
+
 
 zip archive.zip file1
 file2
