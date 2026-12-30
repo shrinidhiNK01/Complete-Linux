@@ -88,7 +88,10 @@ Commonds:-
 eg:- /path/ = ./
 57)sudo updatedb
    locate  <file> = find a file in linux  
-
+58)zip myfiles.zip file1 file2 = compress multiple files in one zipped file in linux 
+59)unzip -l myfiles.zip = list files in zipped file  
+60)wget url_of_file = download file from internet 
+61)curl http://numbersapi . com/random = API call on linux 
 
 File permissions and ownerships:-
 ====================================
